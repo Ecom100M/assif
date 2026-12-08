@@ -1,0 +1,166 @@
+/* =========================================================
+   ASSIF — Maison de tapis du Haut Atlas
+   Données : styles, origines, collections, pièces.
+   ========================================================= */
+window.ASSIF = {
+  styles: {
+    beni:     { label: "Beni Ouarain", region: "Moyen Atlas", kpm2: 42000, rate: 520, mpm2: 1.15,
+                desc: "Le tapis des hauts plateaux froids : laine écrue à poil long, réseau de losanges tracé à la laine brune. Épais, doux, presque silencieux sous le pied." },
+    mrirt:    { label: "Mrirt", region: "Khénifra, Moyen Atlas", kpm2: 60000, rate: 560, mpm2: 1.35,
+                desc: "Le cousin raffiné du Beni Ouarain : poil plus ras, laine plus serrée, motifs ton sur ton qui n'apparaissent qu'à la lumière rasante." },
+    azilal:   { label: "Azilal", region: "Haut Atlas central", kpm2: 50000, rate: 540, mpm2: 1.25,
+                desc: "Fond de laine blanche, symboles libres et colorés. Chaque Azilal est un journal intime : naissances, mariages, saisons, tissés de mémoire." },
+    boujad:   { label: "Boujad", region: "Plaine du Tadla", kpm2: 40000, rate: 480, mpm2: 1.05,
+                desc: "Roses, garances, safrans : le Boujad est le plus joyeux des tapis marocains. Losanges imparfaits, abrash généreux, couleurs vivantes." },
+    taznakht: { label: "Taznakht", region: "Anti-Atlas", kpm2: 90000, rate: 690, mpm2: 1.9,
+                desc: "Le plus dense et le plus exigeant. Laine filée très fin, teintures safran, garance et indigo, bordures dentelées : des mois de nœuds serrés." },
+    hanbel:   { label: "Hanbel", region: "Plateau de Zemmour", kpm2: 0, rate: 380, mpm2: 0.85,
+                desc: "Tissage plat, sans velours : la trame est battue rang après rang. Bandes géométriques, réversible, d'une précision d'horlogerie." }
+  },
+
+  palettes: {
+    beni:     [{ n: "Écru & charbon", c: ["ivory", "charcoal"] }, { n: "Écru & terre", c: ["ivory", "umber", "umber"] }, { n: "Nuit", c: ["charcoal", "ivory"] }],
+    mrirt:    [{ n: "Taupe", c: ["taupe", "greige", "taupeDark"] }, { n: "Mousse", c: ["moss", "mossLight", "mossDark"] }, { n: "Indigo", c: ["indigo", "indigoLight", "indigoDark"] }],
+    azilal:   [{ n: "Jardin", c: ["ivory", "saffron", "rose", "indigo", "black", "olive"] }, { n: "Terre", c: ["ivory", "black", "olive", "teal", "henna"] }, { n: "Garance", c: ["ivory", "madder", "rose", "blush", "black"] }],
+    boujad:   [{ n: "Rose", c: ["rose", "orange", "plum", "saffron", "blush", "indigo"] }, { n: "Safran", c: ["saffron", "madder", "henna", "plum", "ivory", "rose"] }, { n: "Prune", c: ["plum", "rose", "orange", "saffron", "blush", "teal"] }],
+    taznakht: [{ n: "Garance", c: ["madder", "ivory", "saffron", "indigo", "black"] }, { n: "Indigo", c: ["indigo", "ivory", "saffron", "madder", "black"] }, { n: "Nuit", c: ["black", "ivory", "saffron", "madder", "indigo"] }],
+    hanbel:   [{ n: "Classique", c: ["ivory", "indigo", "madder", "black", "saffron"] }, { n: "Oasis", c: ["sand", "teal", "rose", "ivory", "umber"] }, { n: "Garance", c: ["madder", "ivory", "black", "saffron", "indigo"] }]
+  },
+
+  weavers: {
+    rkia:    { name: "Boulemane, Moyen Atlas", short: "Boulemane", spec: "beni" },
+    fadma:   { name: "Vallée des Aït Bouguemez, Haut Atlas", short: "Aït Bouguemez", spec: "azilal" },
+    zahra:   { name: "Mrirt, région de Khénifra", short: "Mrirt", spec: "mrirt" },
+    aicha:   { name: "Taznakht, Anti-Atlas", short: "Taznakht", spec: "taznakht" },
+    khadija: { name: "Boujad, plaine du Tadla", short: "Boujad", spec: "boujad" },
+    hayat:   { name: "Plateau de Zemmour, Moyen Atlas", short: "Zemmour", spec: "hanbel" }
+  },
+
+  collections: [
+    { id: "atlas-blanc", no: "I", name: "Atlas Blanc", kicker: "Laine écrue du Moyen Atlas",
+      line: "La neige du Jbel Ayachi, nouée à la main.",
+      desc: "Des laines jamais teintes, au velours profond, avec des losanges tracés à la laine brune. La collection la plus silencieuse de la maison.",
+      hero: "1749703798727-244799c31d2c", room: "1749703798727-244799c31d2c", tint: "#E9E3D8", ink: "#3A3128" },
+    { id: "garance", no: "II", name: "Garance", kicker: "Rouges végétaux de l'Anti-Atlas",
+      line: "Le rouge vient d'une racine. Il faut trois bains pour l'apprivoiser.",
+      desc: "Des rouges de garance, de henné et de safran. Des tapis denses et chauds, qui prennent la lumière comme une braise.",
+      hero: "1549140600-78c9b8275e9d", room: "1734456416941-416c08f0778e", tint: "#E8D7C9", ink: "#5A2216" },
+    { id: "jardins", no: "III", name: "Jardins d'Azilal", kicker: "Polychromes du Haut Atlas central",
+      line: "Chaque symbole est un souvenir. Aucun n'est dessiné à l'avance.",
+      desc: "Fond de laine claire, symboles libres, couleurs de printemps. Dans la tradition d'Azilal, les motifs sont tissés sans modèle : chaque pièce est différente.",
+      hero: "1505577058444-a3dab90d4253", room: "1505576391880-b3f9d713dc4f", tint: "#E7DFD0", ink: "#3C3424" },
+    { id: "indigo", no: "IV", name: "Nuit d'Indigo", kicker: "Bleus profonds et tissages plats",
+      line: "Le bleu des nuits de l'Atlas, quand la neige éclaire le ciel.",
+      desc: "Indigo naturel, laines de brebis noires, tissages plats d'une précision d'horlogerie. Une collection graphique et calme, pensée pour les intérieurs contemporains.",
+      hero: "1794093467196-59efac59a244", room: "1759472659432-3232e42d04d2", tint: "#DFDEDD", ink: "#1E2638" },
+    { id: "heritage", no: "V", name: "Héritage", kicker: "Pièces de collection · une par saison",
+      line: "Nos pièces les plus denses et les plus longues à tisser.",
+      desc: "Les pièces les plus longues et les plus denses de la maison. Chacune est unique, accompagnée de son certificat d'authenticité.",
+      hero: "1762380371792-9a94903663ca", room: "1770941633927-b7a15557e0e1", tint: "#E4DACB", ink: "#3B2A1A" }
+  ],
+
+  rugs: [
+    { id: "adrar", n: 1, col: "atlas-blanc", name: "Adrar", meaning: "la montagne", style: "beni", w: 200, l: 300, months: 7, price: 2980, weaver: "rkia", tone: "ecru",
+      img: "1683860296253-61fc00cc01df", colors: ["ivory", "charcoal", "greige"],
+      story: "Un Beni Ouarain écru et noir, au velours profond et aux motifs libres. Il garde l'empreinte des pas comme la neige." },
+    { id: "tiziri", n: 2, col: "atlas-blanc", name: "Tiziri", meaning: "le clair de lune", style: "beni", w: 170, l: 240, months: 5, price: 2290, weaver: "rkia", tone: "ecru",
+      img: "1669493051167-fb9994c9691a", colors: ["sand", "ivory", "umber"],
+      story: "Une laine écrue, jamais teinte, au relief doux. Un format pensé pour une chambre ou un coin lecture." },
+    { id: "anzar", n: 3, col: "atlas-blanc", name: "Anzar", meaning: "la pluie", style: "mrirt", w: 200, l: 300, months: 8, price: 2950, weaver: "zahra", tone: "neutre",
+      img: "1696330217918-01d861a08da7", colors: ["ivory", "greige", "taupe"],
+      story: "Deux tons de laine naturelle, sans teinture. Le motif n'apparaît qu'à la lumière rasante, comme la pluie à contre-jour." },
+    { id: "ayur", n: 4, col: "atlas-blanc", name: "Ayur", meaning: "la lune", style: "beni", w: 190, l: 290, months: 7, price: 2790, weaver: "rkia", tone: "ecru",
+      img: "1762356317094-5826049a3641", colors: ["ivory", "charcoal"],
+      story: "Un dessin graphique noir sur fond écru, en laine naturelle non teinte." },
+    { id: "adfel", n: 5, col: "atlas-blanc", name: "Adfel", meaning: "la neige", style: "beni", w: 160, l: 230, months: 5, price: 2150, weaver: "rkia", tone: "ecru",
+      img: "1736794781980-ffc08f14c528", colors: ["ivory", "charcoal", "greige"],
+      story: "Un écru traversé de fines lignes noires, comme des traces dans la neige. Le plus petit format de la collection." },
+
+    { id: "itri", n: 6, col: "garance", name: "Itri", meaning: "l'étoile", style: "taznakht", w: 180, l: 270, months: 9, price: 2990, weaver: "aicha", tone: "terre",
+      img: "1660394585016-508f949df960", colors: ["madder", "black", "ivory", "saffron"],
+      story: "La pièce la plus dense de la collection Garance : un rouge profond, presque brun au soleil couchant." },
+    { id: "tafukt", n: 7, col: "garance", name: "Tafukt", meaning: "le soleil", style: "taznakht", w: 190, l: 280, months: 8, price: 2850, weaver: "aicha", tone: "terre",
+      img: "1762012751357-c3eba1d494e8", colors: ["madder", "indigo", "ivory", "black"],
+      story: "Un rouge sombre qui change avec l'heure, relevé de noir et d'écru." },
+    { id: "tafsut", n: 8, col: "garance", name: "Tafsut", meaning: "le printemps", style: "boujad", w: 170, l: 250, months: 5, price: 2390, weaver: "khadija", tone: "terre",
+      img: "1666707917238-49df8d20d22c", colors: ["madder", "indigoDark", "ivory", "saffron"],
+      story: "Des vagues de rouge plus ou moins soutenu, l'abrash que les collectionneurs recherchent : la marque des teintures faites à la main." },
+    { id: "tilelli", n: 9, col: "garance", name: "Tilelli", meaning: "la liberté", style: "hanbel", w: 180, l: 280, months: 4, price: 2050, weaver: "hayat", tone: "terre",
+      img: "1717744258123-c3aceddf74d1", colors: ["madder", "ivory", "black", "olive"],
+      story: "Un tissage plat parfaitement symétrique, aux bandes géométriques garance, écru et noir. Réversible." },
+
+    { id: "tifawt", n: 10, col: "jardins", name: "Tifawt", meaning: "la lumière", style: "azilal", w: 160, l: 230, months: 5, price: 2190, weaver: "fadma", tone: "couleur",
+      img: "1771838455786-bfe3da93d961", colors: ["saffron", "madder", "indigo", "ivory"],
+      story: "Une étoile garance et indigo sur un fond safran : le soleil de printemps sur les cols de l'Atlas." },
+    { id: "tamazirt", n: 11, col: "jardins", name: "Tamazirt", meaning: "le pays natal", style: "azilal", w: 200, l: 290, months: 6, price: 2590, weaver: "fadma", tone: "couleur",
+      img: "1791736515299-9229e01059aa", colors: ["rose", "indigo", "saffron", "ivory"],
+      story: "Des losanges et des bandes aux couleurs douces, comme une carte de la vallée vue d'en haut." },
+    { id: "tiwizi", n: 12, col: "jardins", name: "Tiwizi", meaning: "l'entraide", style: "azilal", w: 170, l: 250, months: 5, price: 2340, weaver: "fadma", tone: "couleur",
+      img: "1717744258101-783e84e9f7ce", colors: ["saffron", "madder", "black", "ivory"],
+      story: "Tiwizi, c'est le travail collectif du village : les moissons, la tonte, la construction d'une maison. Des couleurs vives sur fond clair." },
+    { id: "azal", n: 13, col: "jardins", name: "Azal", meaning: "le plein jour", style: "boujad", w: 180, l: 260, months: 6, price: 2690, weaver: "khadija", tone: "couleur",
+      img: "1774215915840-22cd38b8bd0e", crop: "&crop=focalpoint&fp-x=.42&fp-y=.62&fp-z=1.45", colors: ["orange", "indigo", "saffron", "ivory"],
+      story: "Le plein soleil de l'Atlas : orange brûlé, safran et indigo." },
+
+    { id: "amane", n: 14, col: "indigo", name: "Amane", meaning: "l'eau", style: "hanbel", w: 160, l: 240, months: 4, price: 2090, weaver: "hayat", tone: "indigo",
+      img: "1791340447616-c884551ffc44", colors: ["sky", "indigo", "madder", "ivory"],
+      story: "Bleu ciel et indigo, les couleurs de l'eau qui court dans les seguias." },
+    { id: "amalu", n: 15, col: "indigo", name: "Amalu", meaning: "le versant d'ombre", style: "mrirt", w: 190, l: 290, months: 7, price: 2790, weaver: "zahra", tone: "indigo",
+      img: "1759146464279-af282e1d2c73", crop: "&crop=focalpoint&fp-x=.5&fp-y=.38&fp-z=1.35", colors: ["indigoDark", "indigo", "greige"],
+      story: "Un indigo profond, tissé serré, qui change de nuance avec la lumière." },
+    { id: "tagut", n: 16, col: "indigo", name: "Tagut", meaning: "la brume", style: "mrirt", w: 170, l: 240, months: 6, price: 2490, weaver: "zahra", tone: "indigo",
+      img: "1701964621015-057c5bc5815f", colors: ["greige", "indigo", "ivory"],
+      story: "Un réseau de rosaces gris-bleu, voilé comme la vallée au petit matin." },
+
+    { id: "tasa", n: 17, col: "heritage", name: "Tasa", meaning: "le cœur", style: "taznakht", w: 200, l: 300, months: 9, price: 2990, weaver: "aicha", tone: "terre", edition: true,
+      img: "1693332559056-02b80991b2e8", colors: ["madder", "black", "saffron", "ivory"],
+      story: "Notre pièce la plus dense : un médaillon central sur un fond garance profond." },
+    { id: "agdal", n: 18, col: "heritage", name: "Agdal", meaning: "le jardin clos", style: "taznakht", w: 180, l: 270, months: 9, price: 2970, weaver: "aicha", tone: "terre", edition: true,
+      img: "1726207286009-d80191ddef4c", colors: ["ivory", "madder", "black", "saffron"],
+      story: "Un réseau de losanges imbriqués, d'une régularité remarquable pour un travail à la main." },
+    { id: "tidit", n: 19, col: "heritage", name: "Tidit", meaning: "la vérité", style: "azilal", w: 190, l: 280, months: 8, price: 2960, weaver: "fadma", tone: "couleur", edition: true,
+      img: "1693332559291-380f10cd2253", colors: ["madder", "indigoDark", "ivory", "saffron"],
+      story: "Un médaillon central sur un champ dense de motifs garance et indigo." }
+  ],
+
+  photos: {
+    hero: ["1505576391880-b3f9d713dc4f", "1749703798727-244799c31d2c", "1549140600-78c9b8275e9d"],
+    riad: "1505577058444-a3dab90d4253",
+    arch: "1770712338702-87ce3b131f25",
+    atlas: "1766680460144-56a2937a5433",
+    desert: "1489573280374-2e193c63726c",
+    valley: "1739464889400-e87ec57f246d",
+    village: "1575064038796-5f31308aa3e9",
+    sheep: "1593535988128-7214bc2cbedc",
+    loom: "1759719441268-7d807f21a4ea",
+    loomBw: "1761410200126-b304f013493b",
+    loomDetail: "1564656622440-e6206eb5ee63",
+    weaving: "1627705954911-940ac915d557",
+    weaving2: "1638310533874-6c124c012e1d",
+    weaving3: "1606681246594-372e9e133ac1",
+    yarn: "1670764732222-e787bccd934f",
+    indigoYarn: "1794093467196-59efac59a244",
+    wool: "1598871956222-26b66d6559fe",
+    woolRaw: "1645960030197-24d311a5ac05",
+    cones: "1719859065270-e6f231f38dd8",
+    rolled: "1549565474-734dc696ba17",
+    stack: "1695632953538-4581c96135ce",
+    vases: "1572853566597-b83cde546912",
+    medersa: "1762380371792-9a94903663ca",
+    bedroom: "1758072328635-586f3c121af2",
+    bedroom2: "1749705329460-07a253cfa2da",
+    loft: "1770941633927-b7a15557e0e1",
+    salon: "1759472659432-3232e42d04d2"
+  },
+
+  tones: { ecru: "Écru & brun", neutre: "Tons naturels", terre: "Terre & garance", couleur: "Polychrome", indigo: "Indigo" },
+
+  faq: [
+    { q: "Pourquoi un tel prix ?", a: "Chaque tapis est entièrement noué à la main, en laine, ce qui représente plusieurs mois de travail. Le temps de métier estimé de chaque pièce est indiqué sur sa fiche." },
+    { q: "Chaque tapis est-il vraiment unique ?", a: "Oui. Chaque pièce n'existe qu'en un seul exemplaire et elle est livrée avec un certificat d'authenticité numéroté. Quand elle est vendue, elle disparaît du site." },
+    { q: "Comment se passe la livraison ?", a: "La livraison à domicile est offerte en Europe, avec suivi. Le tapis est roulé, jamais plié, dans une housse de coton. Ailleurs dans le monde : 240 € forfaitaires. Tous les détails sont sur la page Livraison." },
+    { q: "Et s'il ne convient pas à ma pièce ?", a: "Vous disposez de 30 jours après réception pour changer d'avis. Les conditions sont détaillées sur la page Retours et échanges." },
+    { q: "Comment l'entretenir ?", a: "Aspirez sans brosse rotative, dans le sens du velours, et retournez-le une fois par an pour qu'il vieillisse uniformément. Pour un lavage complet, confiez-le à un professionnel du tapis." },
+    { q: "Puis-je commander un tapis sur mesure ?", a: "Oui : style, dimensions et palette au choix, grâce à notre atelier de composition. Nous vous envoyons un devis ; un acompte de 30 % n'est demandé qu'après validation du dessin." }
+  ]
+};
